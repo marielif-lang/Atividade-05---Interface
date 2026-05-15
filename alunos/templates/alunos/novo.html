@@ -1,0 +1,48 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Novo Cadastro - IFRN{% endblock %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'novo.css' %}">
+{% endblock %}
+{% block content %}
+<section class="form-container">
+    <div class="form-header">
+        <h2>Cadastrar Novo Aluno</h2>
+        <p>Preencha as informações abaixo para simular o cadastro no sistema.</p>
+    </div>
+
+    <form class="static-form">
+        <div class="form-row">
+            <div class="form-group">
+                <label for="nome">Nome Completo</label>
+                <input type="text" id="nome" placeholder="Ex: João da Silva">
+            </div>
+            <div class="form-group">
+                <label for="matricula">Matrícula</label>
+                <input type="text" id="matricula" placeholder="Ex: 202410140000">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="curso">Curso</label>
+            <select id="curso">
+                <option value="">Selecione o curso...</option>
+                <option value="ads">Análise e Desenvolvimento de Sistemas</option>
+                <option value="info">Informática para Internet</option>
+                <option value="redes">Redes de Computadores</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="email">E-mail Acadêmico</label>
+            <input type="email" id="email" placeholder="nome@escolar.ifrn.edu.br">
+        </div>
+
+        <div class="form-actions">
+            <button type="button" class="btn btn-novo">Salvar Aluno (Simulação)</button>
+            <a href="{% url 'alunos:listar' %}" class="btn-cancelar">Cancelar</a>
+        </div>
+    </form>
+</section>
+{% endblock %}

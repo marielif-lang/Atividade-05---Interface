@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Perfil do Aluno - IFRN{% endblock %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'detalhe.css' %}">
+{% endblock css %}
+
+{% block content %}
+<section class="detalhe-container">
+    <div class="perfil-header">
+        <div class="avatar-fake">JS</div>
+        <div class="perfil-titulo">
+            <h2>João Silva Oliveira</h2>
+            <span class="status-tag">Matrícula Ativa</span>
+        </div>
+    </div>
+
+    <div class="perfil-info-grid">
+        <div class="info-item">
+            <label>Matrícula</label>
+            <p>202410140001</p>
+        </div>
+        <div class="info-item">
+            <label>Curso</label>
+            <p>Análise e Desenvolvimento de Sistemas</p>
+        </div>
+        <div class="info-item">
+            <label>E-mail Acadêmico</label>
+            <p>joao.silva@escolar.ifrn.edu.br</p>
+        </div>
+        <div class="info-item">
+            <label>Data de Ingresso</label>
+            <p>15 de Fevereiro de 2024</p>
+        </div>
+        <div class="info-item full-width">
+            <label>Observações</label>
+            <p>Aluno bolsista do projeto de extensão em Desenvolvimento Web.</p>
+        </div>
+    </div>
+
+    <div class="detalhe-footer">
+        <a href="{% url 'alunos:listar' %}" class="btn btn-voltar">← Voltar para Lista</a>
+    </div>
+</section>
+{% endblock %}

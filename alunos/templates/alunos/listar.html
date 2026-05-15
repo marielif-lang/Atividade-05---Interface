@@ -1,0 +1,53 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Lista de Alunos - IFRN{% endblock %}
+{% block css %}
+<link rel="stylesheet" href="{% static 'listar.css' %}">
+{% endblock css %}
+
+{% block content %}
+<section class="lista-container">
+    <div class="lista-header">
+        <h2>Alunos Cadastrados</h2>
+        <a href="{% url 'alunos:novo' %}" class="btn btn-novo">+ Novo Aluno</a>
+    </div>
+
+    <table class="tabela-alunos">
+        <thead>
+            <tr>
+                <th>Matrícula</th>
+                <th>Nome Completo</th>
+                <th>Curso</th>
+                <th class="txt-center">Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>202410140001</td>
+                <td>João Silva Oliveira</td>
+                <td>Análise e Des. de Sistemas</td>
+                <td class="txt-center">
+                    <a href="{% url 'alunos:detalhe' %}" class="btn btn-detalhe">Ver Detalhes</a>
+                </td>
+            </tr>
+            <tr>
+                <td>202410140002</td>
+                <td>Maria Souza Santos</td>
+                <td>Informática para Internet</td>
+                <td class="txt-center">
+                    <a href="{% url 'alunos:detalhe' %}" class="btn btn-detalhe">Ver Detalhes</a>
+                </td>
+            </tr>
+            <tr>
+                <td>202410140003</td>
+                <td>Ricardo Pereira Lima</td>
+                <td>Redes de Computadores</td>
+                <td class="txt-center">
+                    <a href="{% url 'alunos:detalhe' %}" class="btn btn-detalhe">Ver Detalhes</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+{% endblock %}

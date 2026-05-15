@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Início - Sistema de Gestão Escolar{% endblock %}
+
+{% block content %}
+<section class="home-main">
+    <div class="welcome-header">
+        <h1>Bem-vindo ao Sistema de Gestão de Alunos</h1>
+        <p>Protótipo de interface para validação do cliente (IFRN).</p>
+    </div>
+
+    <div class="dashboard-grid">
+        <div class="card-info">
+            <h2>O que é este sistema?</h2>
+            <p>Este sistema permite a visualização e o gerenciamento de matrículas de alunos de forma simplificada e intuitiva.</p>
+        </div>
+
+        <div class="card-info">
+            <h2>Status do Projeto</h2>
+            <p>Atualmente operando em modo <strong>Front-end Estático</strong>. O banco de dados está em fase de planejamento.</p>
+        </div>
+    </div>
+
+    <div class="action-box">
+        <p>Comece explorando as funcionalidades:</p>
+        <div class="home-buttons">
+            <a href="{% url 'alunos:listar' %}" class="btn btn-novo">Ver Lista de Alunos</a>
+            <a href="{% url 'alunos:novo' %}" class="btn btn-ver">Cadastrar Novo Aluno</a>
+        </div>
+    </div>
+</section>
+{% endblock %}

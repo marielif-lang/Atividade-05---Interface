@@ -1,0 +1,164 @@
+/* Configurações Globais */
+:root {
+    --verde-ifrn: #2f9e41;
+    --vermelho-ifrn: #c32e1e;
+    --cinza-escuro: #333333;
+    --cinza-claro: #f4f4f4;
+    --branco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--cinza-escuro);
+    background-color: #f9f9f9;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header e Navegação */
+.navbar {
+    background-color: var(--verde-ifrn);
+    color: var(--branco);
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.8;
+}
+
+/* Conteúdo Principal */
+.content {
+    padding: 40px 0;
+    min-height: 80vh;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+    color: var(--verde-ifrn);
+}
+
+/* Tabelas (Página de Lista) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--branco);
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: var(--verde-ifrn);
+    color: var(--branco);
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+tr:hover {
+    background-color: var(--cinza-claro);
+}
+
+/* Botões */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: background 0.3s;
+}
+
+.btn-novo {
+    background-color: var(--verde-ifrn);
+    color: var(--branco);
+    margin-bottom: 20px;
+}
+
+.btn-ver {
+    background-color: #f0f0f0;
+    color: var(--cinza-escuro);
+    padding: 5px 10px;
+    font-size: 0.85rem;
+    border: 1px solid #ccc;
+}
+
+.btn-ver:hover {
+    background-color: var(--verde-ifrn);
+    color: var(--branco);
+}
+
+/* Formulários (Página Novo) */
+.form-group {
+    margin-bottom: 15px;
+    max-width: 500px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--cinza-escuro);
+    color: var(--branco);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}

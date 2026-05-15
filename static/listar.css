@@ -1,0 +1,112 @@
+/* Container da Lista */
+.lista-container {
+    background-color: var(--branco);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.lista-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid var(--cinza-claro);
+    padding-bottom: 15px;
+}
+
+/* Estilização da Tabela */
+.tabela-alunos {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.tabela-alunos th {
+    background-color: var(--verde-ifrn);
+    color: var(--branco);
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.tabela-alunos td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.tabela-alunos tr:nth-child(even) {
+    background-color: #fcfcfc;
+}
+
+.tabela-alunos tr:hover {
+    background-color: #f1f8f1; /* Tom leve de verde ao passar o mouse */
+}
+
+/* Botão de Detalhes */
+.btn-detalhe {
+    background-color: transparent;
+    color: var(--verde-ifrn);
+    border: 1px solid var(--verde-ifrn);
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-detalhe:hover {
+    background-color: var(--verde-ifrn);
+    color: var(--branco);
+}
+
+/* Auxiliares */
+.txt-center {
+    text-align: center;
+}
+
+.footer {
+    background-color: var(--cinza-escuro);
+    color: var(--branco);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+navbar {
+    background-color: var(--verde-ifrn);
+    color: var(--branco);
+    padding: 1rem 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+    opacity: 0.8;
+}
